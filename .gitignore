@@ -1,0 +1,52 @@
+# --- Páginas en borrador (repo público: no publicar con marcadores) ----------
+# Se quedan en local hasta estar rellenas. Para publicarlas: quitarlas de aquí
+# y descomentar sus líneas en SUMMARY.md.
+cv/experiencia.md
+cv/educacion.md
+skills/herramientas.md
+proyectos/laboratorio/README.md
+
+# --- Instrucciones internas (no son contenido del portafolio) ----------------
+# Se queda en local: Claude Code lo sigue leyendo aunque no esté versionado.
+CLAUDE.md
+
+# --- Secretos y credenciales -------------------------------------------------
+# Red de seguridad, no una garantía: revisa siempre el diff antes de commitear.
+.env
+.env.*
+*.pem
+*.key
+*.ppk
+*.p12
+*.pfx
+*.kdbx
+id_rsa
+id_dsa
+id_ecdsa
+id_ed25519
+*.ovpn
+credenciales*
+credentials*
+secrets*
+*_secret*
+*token*
+*.pcap
+*.pcapng
+
+# --- Salidas de herramientas (pueden contener IPs y datos de objetivos) ------
+nmap-*
+*.nmap
+*.gnmap
+*.xml.bak
+loot/
+scans/
+output/
+
+# --- Sistema y editores ------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*~
